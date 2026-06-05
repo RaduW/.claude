@@ -1,0 +1,15 @@
+backups
+cache
+downloads
+ide
+plugins
+projects
+session-env
+sessions
+tasks
+telemetry
+.last-cleanup
+history.jsonl
+mcp-needs-auth-cache.json
+policy-limits.json
+settings.json
